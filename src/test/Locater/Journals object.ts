@@ -1,0 +1,75 @@
+export default class Journals_Objects {  
+
+    public static LoginPage = {
+  
+        Otheruser: '//a[text()="Other User"]',
+        Username: '#username',
+        Password: '#password-field',
+        Loginbutton: '#login-submit',
+        User_Name : '//*[@class="user_name"]',
+        Time_User_Login: '//*[@class="currentdatetime"]'
+    
+      };
+    
+    public static Function = {
+    
+    menu :("//a[@title='Access Based Menu']"),
+    Finance :("//span[text()='Finance']"),
+    Account_payable :("//span[text()='Accounts Payable']"),
+    Invoice_process :("//span[text()='Invoice Process']"),
+    Journals :("//span[text()='Journals']"),
+    Filter_Icon :("//i[@id='btnfunnel']"),
+    Pass_Invoice_No :("/html/body/app-root/div/div[2]/app-journal-voucher/div/div[2]/app-fjv-journal-grid/div/kendo-grid/div/div/div/table/thead/tr[2]/td[1]/kendo-grid-string-filter-cell/kendo-grid-filter-wrapper-cell/input"),
+    Filter_Order_No :("//*[contains (@ng-reflect-column-label,'Order No Filter')]"),
+    WO_No :("(//*[contains(@class,'eip-link') ])[1]"),
+    Approve :("//i[@id='Approve']"),
+    Edit :("//i[@id='edit']"),
+    Sign_out_Icon :("//i[@id='profiledropdownbtn']"),
+    Signout :("//div//a[text()='Sign Out']"),
+    Yes_Button :("//div//button[text()='Yes']"),
+    No_Button :("//div//button[text()='No']"),
+    OK_Button :("//*[contains(text(),'Ok')]"),
+    Close_Button :("//*[@title='Close']"),
+    Close_page :("(//i[@id='btnClose' or @title='Close'])[2]"),
+    Details :("//*[contains(@class,'mat-dialog-content')]/p"),
+    Header :("(//*//h1)"),
+    Home_Button :("//span//i[@class='fa fa-home']"),
+    Home_Loggedin_User :(".user_name"),
+    EIP :("//*[contains(@class,'logo-title')]"),
+    Advance_Search :("//*[contains(@title,'Advance Search')]"),
+    Advance_Document_Type :("//*[contains(@id,'ddlDocument')]"),
+    Advance_Document_Type_clear :("(//*[@title='clear'])[1]"),
+    Advance_Invoice_Reg_Type :("//*[contains(@id,'ddlBRDocument')]"),
+    Select_Document_Type :("(//*[@class='mat-option-text'])[1]/*"),
+    Advance_Search_Document_Number :("//*[contains(@id,'txtCertificate')]"),
+    Advance_Search_Search :("(//*[contains(@type,'submit')])[2]"),
+    Landing_page_No_Record :("//*[contains(text(),' No records available. ')]"),
+    EBR_Order_Number :("//*[contains(@class,'eip-link')]"),
+    VendoreDetails :("//*[contains(@class,'view-data view-information-vendor')]"),
+    Journals_Details_Payment_Header :("//*[contains(@class,'view-data')]"),
+    Journals_Details_Payment_Details :("//*[contains(@class,'view-label')]"),
+    getVendor_Detail_Header :("//*[contains(@class,'ff-2')]"),
+    Order_Move :("//*[text()='Order Amount']"),
+    Balance_Move :("//*[text()='Balance Amount']"),
+    getVendor_Detaill :("//*[contains(@class,'col-lg-7')]/*"),
+    Rejected :("(//i[@id = 'Reject'])[2]"),
+    Rejected_FSI :("(//i[@id = 'Reject'])[1]"),
+    Rejection_Remark_List :("//*[@id='lstmsgbox']"),
+    Selected_DropDown :("//*[@class='mat-option-text']/*"),
+    Remarks :("(//*[contains(@ng-reflect-placeholder,'Remarks')])[2]"),
+    Title_Journals_Details : '//*[contains (text(),"Journal Detail")]',
+    Header_Journals_Details : '//*[@id="lblJVDetails"]/div/div/div/table/thead/tr/th',
+    Details_Journals_Details : '//*[@id="lblJVDetails"]/div/kendo-grid-list/div/div[1]/table/tbody/tr/td/*',
+    Title_Rate_Componet_Details : '//*[contains (text(),"Rate Component Detail")]',
+    Header_Rate_Componet_Details : '//*[@id="cdk-accordion-child-8"]/div/kendo-grid/div/div[1]/div/table/thead/tr/th',
+    Details_Rate_Componet_Details : '//*[@id="cdk-accordion-child-7"]/div/kendo-grid/div/kendo-grid-list/div/div[1]/table/tbody/tr/td',
+    Approved_Tab : '//*[text()=" Approved "]',
+    Rejected_Tab : '//*[text()=" Rejected "]',
+    All_Tab : '//*[text()=" All "]',
+    Journalize_No : '(//*[contains(@class,"eip-link")])[2]',
+    Purchase_Journal_Detail :'//*[contains(text(),"Journal Detail")]',
+    Rejection_Reasons : '(//*[text()="Rejection Reasons"])[2]',
+
+}
+
+}

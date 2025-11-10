@@ -1,0 +1,87 @@
+export default class VGP_Objects {  
+
+    public static LoginPage = {
+  
+        Otheruser: '//a[text()="Other User"]',
+        Username: '#username',
+        Password: '#password-field',
+        Loginbutton: '#login-submit',
+        User_Name : '//*[@class="user_name"]',
+        EIP : ('//*[contains(@class,"logo-title")]'),
+        Time_User_Login: '//*[@class="currentdatetime"]'
+    
+      };
+
+      public static Function ={
+
+        Finance :('//span[text()="Finance"]'),
+        Financial_Accounts :('//span[text()="Financial Accounts"]'),
+        Vendor_General_Payment :('(//*[contains(text(),"Vendor General Payment")])'),
+        Site_Adhoc_Payment :('(//*[contains(text(),"Site Adhoc Payment")])'),
+        General_VGP_VGS :('(//*[@title="Vendor General Payment"])'),
+        Create :('//*[@id="imgAddNew"]'),
+        Sub_Contractor :('//*[text()="Sub Contractor"]'),
+        Supplier :('//*[text()="Supplier"]'),
+        Payment_type :('//*[@id="aclPayment"]'),
+        Adhoc_Payment_select :('(//*[text()="Site Adhoc Payment"])[3]'),
+        Accounting_center :('//*[@id="lstAccounting"]'),
+        Currency :('(//*[@id="aclCurrency"])[2]'),
+        Job :('//*[@id="lstJob"]'),
+        selected_drop_down :('(//*[@class="mat-option-text"]/*)[1]'),
+        Vendor :('//*[@id="lstVendor"]'),
+        Document_type :('//*[@id="lstOrder1"]'),
+        Order_Numer :('//*[@id="lstOrder"]'),
+        Mode :('//*[@id="lstModeType"]'),
+        Amount :('//*[@data-placeholder="Amount"]'),
+        Purpose_payment :('//*[@id="lstPurposePayment"]'),
+        Remarks :('//*[@id="txtRemark"]'),
+        Toggle_calendar :('(//*[@title="Toggle calendar"]/*)[2]'),
+        Today :('(//*[contains(@class,"k-today")])[1]'),
+        TDS_Amonut :('//*[@id="lblCurrencyDesc"]'),
+        Vendore_Details_Header :('//*[@class="view-label"]'),
+        Vendore_Details :('(//*[@class="view-data"])'),
+        Vendor_Name :('(//*[@id="ShameIndex"])/*[2]'),
+        Vendor_Personal_Details :('(//*[@class="view-data ng-star-inserted"])'),
+        Random_selected :('(//*[@class="mat-option-text"]/*)'),
+        Vendore_History :('(//*[@id="VGPhistoryIndx"])'),
+        Vendore_History_close :('(//*[@id="imgbtnClose"])[2]'),
+        submit :('(//*[@id="btnSubmit"])'),
+        Yes :('//*[text()="Yes"]'),
+        Approval_level :('//*[contains(@class,"trace-level ng-star-inserted")]'),
+        Approval_level_Role :('//*[contains(@class,"trace-destination ng-star-inserted")]'),
+        Ok :('//*[contains(text(),"Ok")]'),
+        Advance_Click :('//*[@title="Advance Search"]'),
+        Advance_Document_no :('//*[@id="DocNo"]'),
+        Advance_Search :('//*[@id="btnSearch"]'),
+        Approved :('//*[@id="AraiHiddenHyphen"]'),
+        Page_close :('(//*[@id="imgbtnClose"])'),
+        Details: ('//*[contains(@class,"mat-dialog-content")]/p'),
+        Header : ('(//*//h1)'),
+        Select : '(//*[@id="Simpleformat"])[1]/parent ::*',
+        Rejection : '(//*[@title="Reject"])[1]',
+        Approval_Remark : '(//*[@placeholder="Remarks"])[1]',
+        Save_Draft : '//*[@id="btnSaveDraft"]',
+        Mouse_Over : '(//*[contains(@class,"eip-link")])[1]',
+        Edit :'(//*[@id="GeneralFuneral"])[1]',
+        cancel : '(//*[@title="Cancel"])[1]',
+        Remark_cancel : '(//*[@id="ExamIndexInformId"])',
+        Status_Document : '(//p)[9]',
+        Close : '//*[@title="close"]',
+        Approved_Tab : '//*[@id="tabApproved"]',
+        Rejected_Tab : '//*[@id="tabRejected"]',
+        All_Tab : '//*[@id="tabAll"]',
+        Request_Number : '(//*[@id="Simpleformat"])[1]',
+        BR_Number : '//*[@id="SecureIndexIndend"]',
+        Status : '//*[@id="DataItemInsure"]',
+        Rejected_status : '//*[@id="YetMainUp"]',
+        Roll : '(//*[contains(@class,"eip-link")])[1]',
+        Check_Box : '(//*[@type="checkbox"])[2]',
+      }
+
+      public static Advance_Search  = {
+
+        search : "(//*[contains(@id,'btnSearch')])",
+        AD_Search : '//*[@id="imgAdvanceFilter"]',
+        Document_No : '//*[@name="eiptext"]',
+      }
+    }

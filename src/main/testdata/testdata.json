@@ -1,0 +1,42 @@
+{
+   "Environment":"https://eip4qa.lntecc.com/eiproot/login",
+   "browserName":"chrome",
+   "EnableHeadless":false,
+   "HQ_SSC_Scrutinizer":"g-sarumathi",
+   "Password":"QA4Lnt@$",
+   "Document": "Invoice Regn",
+   "Invoice_Inward" : "EIP/124/Testing",
+   "Invoice_Type" : "Invoice",
+   "Remarks" : "Testing Purpose on Automation",
+   "Attachment_Document" : " General ",
+   "Attachment_Type" : " Invoice Copy ",
+   "Documents": "Purchase Order",
+   "Supplier" : "Supplier",
+   "Subcontractor" : "Sub Contractor",
+   "NoofDays":"300",
+   "NewValue":"1",
+   "Narration_paid":"Paid",
+   "Narration_payable":"Payable",
+   "Adjust_paid_value":"1",
+   "Tan_No" : "CHEL03823B",
+   "Accounting_center" : "SZ000010",
+   "Currency" : "Indian rupee",
+   "Amount" :"100000",
+   "Category" : "195-TDS U/S 195",
+   "Tax_Type" : "IT TDS",
+   "Percentage" : "100",
+   "Payee" : "LNT Construction",
+   "Account_No" : "4700004568915",
+   "Orginal_Amount" : "500000",
+   "Deduction_Amount" : "10.45",
+   "Email" : "ABCD@test.com",
+   "BG_Type" : "",
+   "Utilized_Amount" : "10",
+   "Job_Code" : "LE120117",
+   "BA_Code" : "S0128520"
+
+}
+
+
+
+   

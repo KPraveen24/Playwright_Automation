@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+      "target": "es2017",
+      "module": "commonjs",
+      "strict": true,
+      "esModuleInterop": true,
+      "resolveJsonModule": true,
+      "types": ["node", "protractor","mssql"]
+    },
+    "include": ["src/**/*.ts", "src/main/report/Mail_config.js"],
+    "exclude": ["node_modules"]
+  }
