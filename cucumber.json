@@ -1,0 +1,28 @@
+{
+    "default": {
+
+        "tags" : "@View_",
+
+        "formatOptions": {
+            "snippetInterface": "async-await"
+        },
+        "paths": [
+            "src/test/file/"
+        ],
+         "dryRun": false,
+         "publishQuiet": true,
+        
+        "require": [
+            "src/test/stepdefination/*.ts",
+             "src/test/hooks/*.ts"
+        ],
+        "requireModule": [
+            "ts-node/register"
+        ],
+        "format": [
+            "json:test-results/Automation_Report.json"            
+        ]
+        
+    }
+
+}

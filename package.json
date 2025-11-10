@@ -1,0 +1,43 @@
+{
+  "name": "Accounts Payable ",
+  "version": "4.0.0",
+  "description": "",
+  "main": "ACP.js",
+  "scripts": {
+    "test": "node runTests.js",
+    "generate-report": "node generateReport.js",
+    "mail-report": "powershell.exe -ExecutionPolicy Bypass -File ./src/main/report/sendOutlookMail.ps1",
+    "generate-and-send": "npm run generate-report && npm run mail-report",
+    "test:ci": "npm run test && npm run generate-and-send"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.46.0",
+    "@types/cucumber": "^7.0.0",
+    "@types/jasmine": "^3.5.10",
+    "@types/jasminewd2": "^2.0.8",
+    "@types/mssql": "^9.1.5",
+    "@types/node": "^20.11.20",
+    "@types/protractor": "^4.0.0",
+    "@types/selenium-webdriver": "^4.1.21",
+    "@types/winston": "^2.4.4",
+    "@zerostep/playwright": "^0.1.5",
+    "jasmine": "^3.6.1",
+    "jasmine-allure-reporter": "^1.0.2",
+    "jasmine-spec-reporter": "^4.2.1",
+    "moment": "^2.29.1",
+    "multiple-cucumber-html-reporter": "^3.6.2",
+    "protractor": "^3.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "cucumber-html-reporter": "^6.0.0",
+    "mssql": "^11.0.1",
+    "nodemailer": "^7.0.3",
+    "winston": "^3.11.0"
+  }
+}
